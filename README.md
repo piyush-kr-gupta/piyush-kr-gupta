@@ -133,7 +133,7 @@ Building reliable mobile experiences, exploring system design, and continuously 
 
 <!-- =================== FEATURED EXPERIENCE ================= -->
 
-<h2 align="center">🏰 GUILD MISSIONS</h2>
+<h2 align="center">🏰 PROJECTS</h2>
 
 <p align="center">
   <i>Some of the production environments and engineering challenges I've worked on.</i>
