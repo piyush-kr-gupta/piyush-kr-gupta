@@ -103,7 +103,7 @@ Building reliable mobile experiences, exploring system design, and continuously 
 <h3 align="center">Primary Weapons</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,java,swift&theme=dark&perline=6" alt="Primary technologies" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,java&theme=dark&perline=6" alt="Primary technologies" />
 </p>
 
 <h3 align="center">Supporting Abilities</h3>
@@ -202,7 +202,7 @@ Building reliable mobile experiences, exploring system design, and continuously 
 
 <!-- ==================== GITHUB ACTIVITY ================== -->
 
-<h2 align="center">📊 POWER LEVELS</h2>
+<!--<h2 align="center">📊 POWER LEVELS</h2>
 
 <p align="center">
   <i>Every commit is another step towards mastery.</i>
@@ -252,7 +252,7 @@ Building reliable mobile experiences, exploring system design, and continuously 
 
 <!-- ================= CONTRIBUTION SNAKE ================== -->
 
-<h2 align="center">🐍 ARMY OF SHADOWS</h2>
+<!--<h2 align="center">🐍 ARMY OF SHADOWS</h2>
 
 <p align="center">
   <i>Every contribution summons another shadow.</i>
@@ -276,7 +276,7 @@ Building reliable mobile experiences, exploring system design, and continuously 
   </picture>
 </p>
 
-<!--
+
   GITHUB ACTION SETUP
 
   Create: .github/workflows/snake.yml
@@ -324,7 +324,7 @@ Building reliable mobile experiences, exploring system design, and continuously 
 
 <!-- ======================== CONNECT ======================= -->
 
-<h2 align="center">💜 JOIN MY GUILD</h2>
+<h2 align="center">💜 CONNECT WITH ME</h2>
 
 <p align="center">
   <i>Have an interesting idea, a challenging project, or an opportunity to collaborate?</i>
@@ -336,7 +336,10 @@ Building reliable mobile experiences, exploring system design, and continuously 
   <a href="https://www.linkedin.com/in/piyush-gupta-0a2354103/">
     <img src="https://img.shields.io/badge/LinkedIn-CONNECT-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://x.com/[YOUR_X_USERNAME]">
+	<a href="https://piyush-kr-gupta.github.io">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <!--<a href="https://x.com/[YOUR_X_USERNAME]">
     <img src="https://img.shields.io/badge/X-FOLLOW-6D28D9?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://instagram.com/[YOUR_INSTAGRAM_USERNAME]">
@@ -347,7 +350,7 @@ Building reliable mobile experiences, exploring system design, and continuously 
   </a>
   <a href="https://youtube.com/@[YOUR_YOUTUBE_USERNAME]">
     <img src="https://img.shields.io/badge/YouTube-SUBSCRIBE-6D28D9?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
+  </a>-->
   <a href="mailto:piyush.kr.work@gmail.com">
     <img src="https://img.shields.io/badge/Email-SAY%20HELLO-C4B5FD?style=for-the-badge&logo=gmail&logoColor=160B2E" alt="Email" />
   </a>
