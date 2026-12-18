@@ -1,29 +1,3 @@
-<!-- =========================================================
-     PIYUSH KUMAR GUPTA | SHADOW MONARCH PROFILE
-     Solo Leveling inspired purple theme
-     Repository: piyush-kr-gupta
-========================================================= -->
-
-<!-- ======================== HEADER ======================== -->
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:090414,40:25104A,100:6D28D9&height=220&section=header&text=SHADOW%20MONARCH&fontSize=42&fontColor=E9D5FF&fontAlignY=35&desc=AWAKEN.%20LEVEL%20UP.%20CONQUER.&descSize=16&descColor=C4B5FD&descAlignY=57"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EDE9FE,40:C4B5FD,100:7C3AED&height=220&section=header&text=SHADOW%20MONARCH&fontSize=42&fontColor=2E1065&fontAlignY=35&desc=AWAKEN.%20LEVEL%20UP.%20CONQUER.&descSize=16&descColor=4C1D95&descAlignY=57"
-    />
-    <img
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:090414,40:25104A,100:6D28D9&height=220&section=header&text=SHADOW%20MONARCH&fontSize=42&fontColor=E9D5FF&fontAlignY=35&desc=AWAKEN.%20LEVEL%20UP.%20CONQUER.&descSize=16&descColor=C4B5FD&descAlignY=57"
-      width="100%"
-      alt="Shadow Monarch purple banner"
-    />
-  </picture>
-</p>
-
 <h1 align="center">Hey there, I'm Piyush Kumar Gupta 👋</h1>
 
 <h3 align="center">⚔️ Senior Mobile Engineer | Flutter & Android Specialist</h3>
