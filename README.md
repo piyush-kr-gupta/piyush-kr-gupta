@@ -1,3 +1,29 @@
+<!-- =========================================================
+     PIYUSH KUMAR GUPTA | SHADOW MONARCH PROFILE
+     Solo Leveling inspired purple theme
+     Repository: piyush-kr-gupta
+========================================================= -->
+
+<!-- ======================== HEADER ======================== -->
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:090414,40:25104A,100:6D28D9&height=220&section=header&text=SHADOW%20MONARCH&fontSize=42&fontColor=E9D5FF&fontAlignY=35&desc=AWAKEN.%20LEVEL%20UP.%20CONQUER.&descSize=16&descColor=C4B5FD&descAlignY=57"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EDE9FE,40:C4B5FD,100:7C3AED&height=220&section=header&text=SHADOW%20MONARCH&fontSize=42&fontColor=2E1065&fontAlignY=35&desc=AWAKEN.%20LEVEL%20UP.%20CONQUER.&descSize=16&descColor=4C1D95&descAlignY=57"
+    />
+    <img
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:090414,40:25104A,100:6D28D9&height=220&section=header&text=SHADOW%20MONARCH&fontSize=42&fontColor=E9D5FF&fontAlignY=35&desc=AWAKEN.%20LEVEL%20UP.%20CONQUER.&descSize=16&descColor=C4B5FD&descAlignY=57"
+      width="100%"
+      alt="Shadow Monarch purple banner"
+    />
+  </picture>
+</p>
+
 <h1 align="center">Hey there, I'm Piyush Kumar Gupta 👋</h1>
 
 <h3 align="center">⚔️ Senior Mobile Engineer | Flutter & Android Specialist</h3>
@@ -11,11 +37,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/CLASS-MOBILE%20ENGINEER-7C3AED?style=for-the-badge&labelColor=160B2E" />
-  <img src="https://img.shields.io/badge/RANK-S--RANK-A78BFA?style=for-the-badge&labelColor=160B2E" />
-  <img src="https://img.shields.io/badge/LOCATION-INDIA-C4B5FD?style=for-the-badge&labelColor=160B2E" />
+  <img src="https://img.shields.io/badge/EXPERIENCE-6Y 9M -A78BFA?style=for-the-badge&labelColor=160B2E" />
+  <img src="https://img.shields.io/badge/LOCATION-INDIA-7C3AED?style=for-the-badge&labelColor=160B2E" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/piyush-kr-gupta?tab=followers">
     <img src="https://img.shields.io/github/followers/piyush-kr-gupta?label=Followers&style=for-the-badge&color=7C3AED&labelColor=160B2E&logo=github&logoColor=white" alt="GitHub followers" />
   </a>
@@ -23,7 +49,7 @@
     <img src="https://img.shields.io/github/stars/piyush-kr-gupta?label=Stars&style=for-the-badge&color=A78BFA&labelColor=160B2E&logo=github&logoColor=white" alt="GitHub stars" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=piyush-kr-gupta&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge" alt="Profile views" />
-</p>
+</p> -->
 
 <br />
 
@@ -31,9 +57,7 @@
 
 <h2 align="center">◈ SYSTEM PROFILE</h2>
 
-<table width="100%" border="0" cellspacing="0" cellpadding="12">
-  <tr>
-    <td width="65%" valign="middle">
+
 
 ### Hey, I'm Piyush! 👨‍💻
 
@@ -65,34 +89,6 @@ Building reliable mobile experiences, exploring system design, and continuously 
   </a>
 </p>
 
-    </td>
-    <td width="35%" align="center" valign="middle">
-
-<img
-  src="https://github.com/piyush-kr-gupta.png"
-  width="220"
-  alt="Piyush Kumar Gupta"
-/>
-
-<br /><br />
-
-<strong>PIYUSH KUMAR GUPTA</strong>
-
-<br />
-
-<sub>Senior Mobile Engineer</sub>
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/EXPERIENCE-6.5%2B%20YEARS-7C3AED?style=for-the-badge&labelColor=160B2E" />
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20EVOLVING-A78BFA?style=for-the-badge&labelColor=160B2E" />
-
-    </td>
-  </tr>
-</table>
 
 <br />
 
