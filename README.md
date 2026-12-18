@@ -6,7 +6,7 @@
 
 <!-- ======================== HEADER ======================== -->
 
-<p align="center">
+<!--<p align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
@@ -22,7 +22,7 @@
       alt="Shadow Monarch purple banner"
     />
   </picture>
-</p>
+</p> -->
 
 <h1 align="center">Hey there, I'm Piyush Kumar Gupta 👋</h1>
 
